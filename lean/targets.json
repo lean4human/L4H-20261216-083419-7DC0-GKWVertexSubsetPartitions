@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DC0-GKWVertexSubsetPartitions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "7c77c482270bc9a6efbf4fbbf8fc02fe0e6521518ad65ceb1a6b2dae30e0a931",
+      "source": {
+        "revision": "01fac0a430aedb9de687e2890fcccd4bd098c57e",
+        "path": "README.md",
+        "sha256": "a3e4b5df3647c9e0630ab476ae7a2cf72b653da16b1221de5a568cbfbd8ee463",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 10, Proposition 3.3",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "Every vertex subset $A$ admits at most $\\exp((|A|/2)(\\log d-1+\\gamma)+Cnd^{-1/3})$ partitions into singletons, edges and squares, uniformly for some absolute $C>0$ and all large $d$.",
+          "title": "A uniform partition estimate on arbitrary vertex subsets",
+          "value": "No balance condition is needed on the residual set."
+        },
+        "zh": {
+          "statement": "存在绝对常数 $C>0$，使充分大的 $d$ 下任意顶点子集 $A$ 的单点、边和正方形划分数至多为 $\\exp((|A|/2)(\\log d-1+\\gamma)+Cnd^{-1/3})$。",
+          "title": "任意顶点子集上的统一划分估计",
+          "value": "剩余顶点集无需满足奇偶平衡。"
+        }
+      }
+    }
+  }
 }
