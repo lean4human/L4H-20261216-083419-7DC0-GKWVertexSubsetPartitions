@@ -1,0 +1,77 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Proposition 3.3 . For every subset A\\subseteq V(Q_{d}) with m=|A|/2 , Z_{d}(A)\\leq\\exp\\left(m(\\log d-1+\\gamma)+O(nd^{-1/3})\\right), (3.9) where the error term is uniform over all choices of A .",
+      "id": "subcube-11",
+      "lean_fragment": "def wishpool_target_prop : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop, ∀ A : Set (GKWPoint 2 d),\n    ((gkwPartitions 2 d {0,1,2} A).ncard : ℝ) ≤\n      Real.exp ((A.ncard : ℝ)/2 * (Real.log d - 1 + gkwGamma) +\n        C * gkwN d * (d : ℝ)^(-(1/3:ℝ)))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-01fac0a430aedb9de687e2890fcccd4bd098c57e",
+  "reading": {
+    "en": {
+      "contribution": "A uniform partition estimate on arbitrary vertex subsets.",
+      "credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+      "motivation": "No balance condition is needed on the residual set.",
+      "statement": "Every vertex subset $A$ admits at most $\\exp((|A|/2)(\\log d-1+\\gamma)+Cnd^{-1/3})$ partitions into singletons, edges and squares, uniformly for some absolute $C>0$ and all large $d$.",
+      "title": "A uniform partition estimate on arbitrary vertex subsets"
+    },
+    "zh": {
+      "contribution": "任意顶点子集上的统一划分估计。",
+      "credit": "Guo、Kuang 和 Wang 在原文中给出了证明。",
+      "motivation": "剩余顶点集无需满足奇偶平衡。",
+      "statement": "存在绝对常数 $C>0$，使充分大的 $d$ 下任意顶点子集 $A$ 的单点、边和正方形划分数至多为 $\\exp((|A|/2)(\\log d-1+\\gamma)+Cnd^{-1/3})$。",
+      "title": "任意顶点子集上的统一划分估计"
+    }
+  },
+  "repository": "lean4human/L4H-20261216-083419-7DC0-GKWVertexSubsetPartitions",
+  "review_scope": {
+    "boundary_cases": "No parity condition is imposed, including on odd sized sets.",
+    "correspondence": {
+      "conclusion": "Every vertex subset $A$ admits at most $\\exp((|A|/2)(\\log d-1+\\gamma)+Cnd^{-1/3})$ partitions into singletons, edges and squares, uniformly for some absolute $C>0$ and all large $d$.",
+      "correspondence": "The real half-cardinality permits odd sets. The error is independent of the subset.",
+      "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$.",
+      "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$.",
+      "reviewer": "site-review-HDvYaPi_2BlNwtFr-YVuYHHBRubn3EVa2OKtJ4SRDik",
+      "scope": "p. 10, Proposition 3.3",
+      "source_statement": "Proposition 3.3 . For every subset A\\subseteq V(Q_{d}) with m=|A|/2 , Z_{d}(A)\\leq\\exp\\left(m(\\log d-1+\\gamma)+O(nd^{-1/3})\\right), (3.9) where the error term is uniform over all choices of A ."
+    },
+    "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+    "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$.",
+    "nonvacuity": "The full vertex set and the empty set are allowed.",
+    "preparer": "site-publication-01fac0a430aedb9de687e2890fcccd4bd098c57e",
+    "reviewer": "site-review-HDvYaPi_2BlNwtFr-YVuYHHBRubn3EVa2OKtJ4SRDik",
+    "source_sha256": "a3e4b5df3647c9e0630ab476ae7a2cf72b653da16b1221de5a568cbfbd8ee463",
+    "target_digest": "7c77c482270bc9a6efbf4fbbf8fc02fe0e6521518ad65ceb1a6b2dae30e0a931"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Manting Guo",
+      "Peiru Kuang",
+      "Yan Wang"
+    ],
+    "locator": "p. 10, Proposition 3.3",
+    "path": "README.md",
+    "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+    "revision": "01fac0a430aedb9de687e2890fcccd4bd098c57e",
+    "sha256": "a3e4b5df3647c9e0630ab476ae7a2cf72b653da16b1221de5a568cbfbd8ee463"
+  },
+  "source_digest": "a3e4b5df3647c9e0630ab476ae7a2cf72b653da16b1221de5a568cbfbd8ee463",
+  "sources": {
+    "README.md": {
+      "sha256": "a3e4b5df3647c9e0630ab476ae7a2cf72b653da16b1221de5a568cbfbd8ee463"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen Filter Topology\nopen scoped Classical\n\nabbrev GKWPoint (q d : ℕ) := Fin d → Fin q\n\ndef gkwCube {q d : ℕ} (B : Set (GKWPoint q d)) (r : ℕ) : Prop :=\n  ∃ (S : Finset (Fin d)) (a : GKWPoint q d),\n    S.card = r ∧ B = {x | ∀ i, i ∉ S → x i = a i}\n\ndef gkwPartitions (q d : ℕ) (D : Set ℕ) (A : Set (GKWPoint q d)) :=\n  {P : Set (Set (GKWPoint q d)) |\n    (∀ B ∈ P, ∃ r ∈ D, gkwCube B r) ∧\n    P.Pairwise Disjoint ∧ ⋃₀ P = A}\n\nnoncomputable def gkwF (q d : ℕ) (D : Set ℕ) : ℝ :=\n  (gkwPartitions q d D Set.univ).ncard\n\nnoncomputable def gkwN (d : ℕ) : ℝ := (2 : ℝ)^(d-1)\nnoncomputable def gkwP : ℝ := Real.sqrt 3 - 1\nnoncomputable def gkwAlpha : ℝ := (1 - gkwP) / 2\nnoncomputable def gkwGamma : ℝ := -Real.log gkwP - gkwAlpha\nnoncomputable def gkwCount {q d : ℕ} (P : Set (Set (GKWPoint q d))) (r : ℕ) :=\n  {B ∈ P | gkwCube B r}.ncard\n\nnoncomputable def gkwCovered {q d : ℕ} (P : Set (Set (GKWPoint q d))) (I : Set ℕ) :=\n  {v | ∃ B ∈ P, v ∈ B ∧ ∃ r ∈ I, gkwCube B r}.ncard\n\nnoncomputable def gkwProb {q d : ℕ} (D : Set ℕ)\n    (E : Set (Set (GKWPoint q d)) → Prop) : ℝ :=\n  ({P ∈ gkwPartitions q d D Set.univ | E P}.ncard : ℝ) / gkwF q d D\n\ndef gkwSide {d : ℕ} (v : GKWPoint 2 d) : ℕ :=\n  (∑ i, (v i).val) % 2\n\ndef gkwBalanced {d : ℕ} (A : Set (GKWPoint 2 d)) (b : ℕ) : Prop :=\n  ∀ j : ℕ, j < 2 → {v ∈ A | gkwSide v = j}.ncard = b\n\nnoncomputable def gkwPsi (q x : ℝ) : ℝ :=\n  Real.log (1 + q/2)/2 - x - (1-2*x)/2 * Real.log (1-2*x) - x * Real.log q\n\ndef wishpool_target_prop : Prop :=\n  ∃ C : ℝ, 0 < C ∧ ∀ᶠ d : ℕ in atTop, ∀ A : Set (GKWPoint 2 d),\n    ((gkwPartitions 2 d {0,1,2} A).ncard : ℝ) ≤\n      Real.exp ((A.ncard : ℝ)/2 * (Real.log d - 1 + gkwGamma) +\n        C * gkwN d * (d : ℝ)^(-(1/3:ℝ)))\n",
+    "state": "preparing",
+    "target_digest": "7c77c482270bc9a6efbf4fbbf8fc02fe0e6521518ad65ceb1a6b2dae30e0a931"
+  },
+  "target_id": "proposition"
+}

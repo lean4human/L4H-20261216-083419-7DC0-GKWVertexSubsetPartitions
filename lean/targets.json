@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "7c77c482270bc9a6efbf4fbbf8fc02fe0e6521518ad65ceb1a6b2dae30e0a931",
-      "source": {
-        "revision": "01fac0a430aedb9de687e2890fcccd4bd098c57e",
-        "path": "README.md",
-        "sha256": "a3e4b5df3647c9e0630ab476ae7a2cf72b653da16b1221de5a568cbfbd8ee463",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 10, Proposition 3.3",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "Every vertex subset $A$ admits at most $\\exp((|A|/2)(\\log d-1+\\gamma)+Cnd^{-1/3})$ partitions into singletons, edges and squares, uniformly for some absolute $C>0$ and all large $d$.",
@@ -37,7 +23,45 @@
           "title": "任意顶点子集上的统一划分估计",
           "value": "剩余顶点集无需满足奇偶平衡。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "No parity condition is imposed, including on odd sized sets.",
+        "correspondence": {
+          "conclusion": "Every vertex subset $A$ admits at most $\\exp((|A|/2)(\\log d-1+\\gamma)+Cnd^{-1/3})$ partitions into singletons, edges and squares, uniformly for some absolute $C>0$ and all large $d$.",
+          "correspondence": "The real half-cardinality permits odd sets. The error is independent of the subset.",
+          "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$.",
+          "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$.",
+          "reviewer": "site-review-HDvYaPi_2BlNwtFr-YVuYHHBRubn3EVa2OKtJ4SRDik",
+          "scope": "p. 10, Proposition 3.3",
+          "source_statement": "Proposition 3.3 . For every subset A\\subseteq V(Q_{d}) with m=|A|/2 , Z_{d}(A)\\leq\\exp\\left(m(\\log d-1+\\gamma)+O(nd^{-1/3})\\right), (3.9) where the error term is uniform over all choices of A ."
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. $p=\\sqrt3-1$, $\\alpha=(1-p)/2$, $\\gamma=-\\log p-\\alpha$, $a=n(\\log d-1+\\gamma)$.",
+        "evidence": {
+          "audit_sha256": "f15f1cd536a9dc02258145379f1a6b5f899d55c5884ec41aaf50a737e86cbad9",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3d030661421c8eb878c0f349953c0f10e1a940f6ca6e825031cc95cfaaae5f06"
+        },
+        "nonvacuity": "The full vertex set and the empty set are allowed.",
+        "preparer": "site-publication-01fac0a430aedb9de687e2890fcccd4bd098c57e",
+        "reviewer": "site-review-HDvYaPi_2BlNwtFr-YVuYHHBRubn3EVa2OKtJ4SRDik",
+        "source_sha256": "a3e4b5df3647c9e0630ab476ae7a2cf72b653da16b1221de5a568cbfbd8ee463",
+        "target_digest": "7c77c482270bc9a6efbf4fbbf8fc02fe0e6521518ad65ceb1a6b2dae30e0a931"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 10, Proposition 3.3",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "01fac0a430aedb9de687e2890fcccd4bd098c57e",
+        "sha256": "a3e4b5df3647c9e0630ab476ae7a2cf72b653da16b1221de5a568cbfbd8ee463"
+      },
+      "state": "ready",
+      "target_digest": "7c77c482270bc9a6efbf4fbbf8fc02fe0e6521518ad65ceb1a6b2dae30e0a931"
     }
   }
 }

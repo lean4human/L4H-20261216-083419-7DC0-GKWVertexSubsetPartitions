@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Sets with an odd number of vertices are included.",
+      "clause": "subcube-11",
+      "conclusion": "The count is at most the printed exponential.",
+      "definitions": "Half of the size of the set is a real number.",
+      "dependencies": "Uses finite counts and the real exponential function.",
+      "hypotheses": "No balance or parity condition is placed on the set.",
+      "nonvacuity": "The empty set and the whole cube are both admissible.",
+      "quantifiers": "One constant serves all vertex sets in all large dimensions.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3d030661421c8eb878c0f349953c0f10e1a940f6ca6e825031cc95cfaaae5f06",
+  "repository": "lean4human/L4H-20261216-083419-7DC0-GKWVertexSubsetPartitions",
+  "reviewer_operation": "site-review-HDvYaPi_2BlNwtFr-YVuYHHBRubn3EVa2OKtJ4SRDik",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The proposition bounds the number of partitions of an arbitrary vertex set into singletons, edges and squares. The target has half of the size of the set in the exponent and one constant in the error term for all sets in all large dimensions.",
+  "source_digest": "a3e4b5df3647c9e0630ab476ae7a2cf72b653da16b1221de5a568cbfbd8ee463",
+  "target_id": "proposition"
+}
